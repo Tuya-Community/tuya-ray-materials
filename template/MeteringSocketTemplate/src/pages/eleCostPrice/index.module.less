@@ -1,0 +1,74 @@
+.scrollContent {
+  position: fixed;
+  inset: 0;
+}
+.content {
+  padding: 28rpx 32rpx;
+  padding-bottom: calc(28rpx + env(safe-area-inset-bottom, 0px));
+  --cell-vertical-padding: 16rpx;
+  --cell-horizontal-padding: 32rpx;
+  --cell-line-height: 44rpx;
+  --field-label-color: var(--font-gray-0);
+  --field-label-font-size: 32rpx;
+  --field-label-line-height: 44rpx;
+  --field-left-body-padding-right: 16rpx;
+  --field-input-text-color: var(--font-gray-0);
+  --field-input-text-font-size: 34rpx;
+  --field-placeholder-text-color: var(--font-gray-1);
+}
+.title {
+  font-size: 28rpx;
+  line-height: 40rpx;
+  color: var(--font-gray-1);
+}
+.normalCard,
+.card {
+  border-radius: 16rpx;
+  overflow: hidden;
+  background: var(--app-B6, #fff);
+}
+.normalCard {
+  margin: 24rpx 0 60rpx;
+}
+.period {
+  margin-top: 24rpx;
+}
+.label {
+  font-weight: 600;
+}
+.range {
+  padding: 0 32rpx 40rpx;
+}
+.rangeButton {
+  --button-default-background-color: var(--app-B1, #f7f7f7);
+  --button-default-border-color: transparent;
+  --button-default-height: 92rpx;
+  --button-border-radius: 16rpx;
+}
+.rangeValues {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24rpx;
+  font-size: 32rpx;
+  font-weight: 600;
+  color: var(--font-gray-1);
+}
+.rangeSeparator {
+  font-size: 48rpx;
+  color: var(--font-gray-0);
+}
+.deleteAction {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  --button-default-background-color: transparent;
+  --button-default-border-color: transparent;
+}
+.add {
+  margin-top: 24rpx;
+}
+.save {
+  margin: 96rpx 16rpx 0;
+}

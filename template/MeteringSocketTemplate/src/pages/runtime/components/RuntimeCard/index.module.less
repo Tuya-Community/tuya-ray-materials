@@ -1,0 +1,46 @@
+.card {
+  color: var(--font-gray-0);
+  margin-top: 48rpx;
+}
+.title {
+  font-weight: 500;
+  font-size: 34rpx;
+  line-height: 48rpx;
+}
+.content {
+  margin-top: 16rpx;
+  display: flex;
+  border-radius: 24rpx;
+  background-color: #ffffff;
+  padding: 32rpx;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 240rpx;
+
+  :root[theme='dark'] & {
+    background-color: rgb(26, 26, 26);
+  }
+}
+.statistic {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+}
+.value {
+  font-weight: 700;
+  font-size: 96rpx;
+  line-height: 132rpx;
+}
+.minValue {
+  font-weight: 700;
+  font-size: 60rpx;
+  line-height: 82rpx;
+}
+.valueDesc {
+  color: var(--font-gray-1);
+  font-weight: 500;
+  font-size: 28rpx;
+  line-height: 40rpx;
+  text-align: center;
+}

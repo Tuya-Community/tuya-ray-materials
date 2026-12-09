@@ -1,0 +1,94 @@
+.container {
+  display: flex;
+  padding-left: 32rpx;
+  height: 82rpx * 2;
+  padding-right: 32rpx;
+  padding-bottom: 0rpx;
+  overflow-x: scroll;
+}
+
+.scroller {
+  padding: 0 32rpx;
+  overflow-x: scroll;
+  height: 82rpx * 2;
+}
+
+.scroller-content {
+  display: flex;
+  width: fit-content;
+  height: 100%;
+}
+
+.card {
+  height: 82rpx * 2;
+  min-width: 160rpx * 2;
+  background: rgba(255, 255, 255, 0.5);
+  border: 1rpx solid rgba(0, 0, 0, 0.2);
+  border-radius: 24rpx;
+  padding: 24rpx 72rpx 24rpx 24rpx;
+  display: flex;
+  margin-right: 16rpx;
+  position: relative;
+  &:last-child {
+    margin-right: 0;
+  }
+
+  :root[theme='dark'] & {
+    border: none;
+    overflow: hidden;
+    background: url('./rect-top-bg.png') no-repeat center center;
+    background-size: 100% 100%;
+  }
+}
+
+.hover {
+  opacity: 0.5;
+}
+
+.icon {
+  align-self: center;
+  min-width: 48rpx;
+  margin-right: 24rpx;
+}
+
+.cardContent {
+  flex: 1;
+  align-self: center;
+  margin-right: 16rpx;
+}
+
+.value {
+  font-weight: 700;
+  font-size: 40rpx;
+  line-height: 54rpx;
+  color: var(--font-gray-0);
+  margin-right: 4rpx;
+  word-break: keep-all;
+}
+
+.valueUnit {
+  font-weight: 500;
+  font-size: 24rpx;
+  line-height: 34rpx;
+  color: var(--font-gray-1);
+  margin-right: 8rpx;
+  word-break: keep-all;
+}
+
+.diffIcon {
+  margin-right: 4rpx;
+}
+
+.diffText {
+  font-weight: 500;
+  font-size: 20rpx;
+  line-height: 24rpx;
+  word-break: keep-all;
+}
+
+.desc {
+  font-weight: 500;
+  font-size: 24rpx;
+  line-height: 34rpx;
+  color: var(--font-gray-1);
+}

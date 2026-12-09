@@ -1,0 +1,56 @@
+.header {
+  height: 96rpx;
+  line-height: 96rpx;
+  text-align: center;
+  font-size: 28rpx;
+  color: var(--font-gray-1);
+  box-sizing: border-box;
+  border-bottom: 1rpx solid var(--app-B6-N7, #ebedf0);
+}
+.subHeader {
+  display: flex;
+  padding-top: 12rpx;
+  text-align: center;
+  font-size: 28rpx;
+  line-height: 40rpx;
+  color: var(--font-gray-0);
+
+  > view {
+    flex: 1;
+  }
+}
+.wheelViewport {
+  height: 400rpx;
+  margin-bottom: 16rpx;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.wheel {
+  flex-shrink: 0;
+  --picker-padding: 0;
+  --picker-option-font-size: 32rpx;
+  --picker-option-selected-text-color: var(--font-gray-0);
+  --picker-option-selected-font-weight-bold: 400;
+}
+.footer {
+  display: flex;
+  align-items: center;
+  border-top: 10rpx solid var(--app-B1, #f5f5f5);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+  --button-default-height: 96rpx;
+  --button-default-background-color: transparent;
+  --button-default-border-color: transparent;
+  --button-default-color: var(--font-gray-0);
+  --button-normal-font-size: 32rpx;
+}
+.action {
+  flex: 1;
+  min-width: 0;
+}
+.divider {
+  width: 2rpx;
+  height: 48rpx;
+  background: var(--app-B6-N7, #eee);
+}

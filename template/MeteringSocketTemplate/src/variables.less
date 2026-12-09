@@ -1,0 +1,18 @@
+// 运行时 CSS 变量（平台随系统深浅色自动切换，:root 上的 theme 属性由 App 维护）
+:root {
+  // font
+  --font-gray-0: #3e5265;
+  --font-gray-1: #a2a9b4;
+  --font-gray-2: rgba(62, 82, 101, 0.8);
+
+  // 保持弹窗遮罩在深浅色下的原有透明度，关闭新版组件默认启用的背景模糊。
+  --overlay-blur-radius: 0px;
+  --overlay-blur-background: var(--smart-ui-overlay, rgba(0, 0, 0, 0.4));
+}
+
+:root[theme='dark'] {
+  // 暗色主题
+  --font-gray-0: #ffffff;
+  --font-gray-1: rgba(255, 255, 255, 0.6);
+  --font-gray-2: rgba(255, 255, 255, 0.8);
+}

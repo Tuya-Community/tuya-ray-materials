@@ -1,0 +1,38 @@
+.view {
+  height: 100vh;
+  padding: 32rpx 32rpx 0;
+  color: var(--font-gray-0);
+}
+.logCard {
+  padding: 32rpx 32rpx 0;
+  margin-bottom: 32rpx;
+  border-radius: 24rpx;
+  background-color: #ffffff;
+
+  :root[theme='dark'] & {
+    background-color: rgb(26, 26, 26);
+  }
+}
+.logCardHeader {
+  font-weight: 600;
+}
+.logCardDivider {
+  height: 2rpx;
+  margin: 24rpx 0;
+  background-color: #f3f5f6;
+
+  :root[theme='dark'] & {
+    background-color: rgba(255, 255, 255, 0.1);
+  }
+}
+.logCardContent {
+  font-size: 28rpx;
+}
+.logItem {
+  display: flex;
+  flex-direction: row;
+  padding-bottom: 32rpx;
+}
+.logItemLeft {
+  padding-right: 26rpx;
+}

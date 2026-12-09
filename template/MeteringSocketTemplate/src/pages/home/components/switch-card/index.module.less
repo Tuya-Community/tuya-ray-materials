@@ -1,0 +1,29 @@
+.box {
+  height: 128rpx;
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 24rpx;
+  box-shadow: 2px 2px 10px 0px rgba(0, 0, 0, 0.05);
+
+  &.active {
+    background-color: var(--app-M1);
+  }
+
+  :root[theme='dark'] & {
+    border-radius: 0;
+    background-color: unset;
+    background-image: url('./power-bg.png');
+    background-size: 100% 100%;
+    box-shadow: none;
+    backdrop-filter: blur(10rpx);
+    &.active {
+      background-color: unset;
+      border-radius: 24rpx;
+      backdrop-filter: none;
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.3) 0%, rgba(255, 255, 255, 0) 30%),
+        var(--app-M1);
+    }
+  }
+}

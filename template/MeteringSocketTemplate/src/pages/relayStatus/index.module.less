@@ -1,0 +1,37 @@
+.container {
+  padding: 28rpx 32rpx;
+  height: 100vh;
+}
+.item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 32rpx;
+  margin-bottom: 24rpx;
+  border-radius: 24rpx;
+  background-color: #ffffff;
+
+  :root[theme='dark'] & {
+    background-color: rgb(26, 26, 26);
+  }
+}
+.hover {
+  opacity: 0.5;
+}
+.title {
+  font-weight: 600;
+  font-size: 34rpx;
+  line-height: 44rpx;
+  margin-bottom: 16rpx;
+  color: var(--font-gray-0);
+  word-wrap: break-word;
+  word-break: break-all;
+}
+.subTitle {
+  font-weight: 400;
+  font-size: 28rpx;
+  line-height: 34rpx;
+  color: var(--font-gray-1);
+  word-wrap: break-word;
+  word-break: break-all;
+}

@@ -1,0 +1,44 @@
+.container {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+}
+.scrollContent {
+  flex: 1;
+  height: 0;
+  min-height: 0;
+}
+.content {
+  padding: 28rpx 32rpx;
+  --cell-vertical-padding: 16rpx;
+  --cell-horizontal-padding: 32rpx;
+  --cell-line-height: 44rpx;
+  --field-label-color: var(--font-gray-0);
+  --field-label-font-size: 32rpx;
+  --field-label-line-height: 44rpx;
+  --field-left-body-padding-right: 16rpx;
+  --field-input-text-color: var(--font-gray-0);
+  --field-input-text-font-size: 34rpx;
+  --field-placeholder-text-color: var(--font-gray-1);
+}
+.tip {
+  font-weight: 400;
+  font-size: 24rpx;
+  line-height: 34rpx;
+  color: var(--font-gray-1);
+}
+.card {
+  margin-top: 24rpx;
+  border-radius: 16rpx;
+  overflow: hidden;
+}
+.label {
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+.footer {
+  flex-shrink: 0;
+  padding: 0 48rpx 28rpx;
+  padding-bottom: calc(28rpx + env(safe-area-inset-bottom, 0px));
+}

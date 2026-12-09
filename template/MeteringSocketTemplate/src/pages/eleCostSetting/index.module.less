@@ -1,0 +1,27 @@
+.scrollContent {
+  position: fixed;
+  inset: 0;
+}
+.content {
+  padding: 8rpx 32rpx 28rpx;
+  padding-bottom: calc(28rpx + env(safe-area-inset-bottom, 0px));
+  --cell-vertical-padding: 32rpx;
+  --cell-horizontal-padding: 32rpx;
+  --cell-font-size: 36rpx;
+  --cell-line-height: 50rpx;
+  --cell-text-color: var(--font-gray-0);
+  --cell-value-color: var(--font-gray-1);
+}
+.card {
+  margin: 24rpx 0;
+  border-radius: 24rpx;
+  font-weight: 600;
+}
+.value,
+.tip {
+  font-size: 28rpx;
+  line-height: 40rpx;
+}
+.tip {
+  color: var(--font-gray-1);
+}
