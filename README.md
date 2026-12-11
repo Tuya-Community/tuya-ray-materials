@@ -904,5 +904,16 @@ Tuya Ray Materials
   </details>
   </td>
 </tr>
+
+<tr>
+  <td id="SingleConnectorEvChargerTemplate">2026/12</td>
+  <td><a href="https://github.com/Tuya-Community/tuya-ray-materials?path=template/SingleConnectorEvChargerTemplate">SingleConnectorEvChargerTemplate</a></td>
+  <td>
+  <details>
+  <summary>Scan QRCode</summary>
+  <a href="https://developer.tuya.com/material/library_hKiOVClc/component?code=SingleConnectorEvChargerTemplate" target="_blank">View Details</a>
+  </details>
+  </td>
+</tr>
 </table>
 <!-- txp-asset-qrcode-end -->

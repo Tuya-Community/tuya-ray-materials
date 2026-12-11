@@ -1,0 +1,79 @@
+.homeContainer {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+
+  &::after {
+    content: '';
+    display: block;
+    height: constant(safe-area-inset-bottom);
+    /* 兼容 iOS < 11.2 */
+    height: env(safe-area-inset-bottom);
+    /* 兼容 iOS >= 11.2 */
+  }
+}
+
+.content {
+  padding: 32rpx 0;
+
+  :global(.smart-swipe-cell__right) {
+    display: flex;
+    align-items: center;
+  }
+}
+
+.add {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin: 0 32rpx;
+
+  height: 200rpx;
+  border-radius: 23rpx;
+  border: 2px dashed var(--main-border-color);
+
+  font-size: 36rpx;
+
+  --icon-color: var(--main-color);
+
+  text,
+  .addIcon {
+    opacity: 0.5;
+  }
+}
+
+.addIcon {
+  font-size: 60rpx;
+  margin-right: 20rpx;
+}
+
+.deleteIcon {
+  width: 64rpx;
+  height: 64rpx;
+  border-radius: 50%;
+  background: #F04C4C;
+
+  position: relative;
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    width: 32rpx;
+    height: 5rpx;
+    border-radius: 32rpx;
+    background: #fff;
+  }
+
+}
+
+.empty {
+  margin-top: 32rpx;
+  opacity: 0.5;
+
+  text-align: center;
+}

@@ -1,0 +1,69 @@
+.navigation-bar {
+  width: 100%;
+
+  &-placeholder {
+    width: 100%;
+  }
+
+  &-status-bar {
+    width: 100%;
+  }
+
+  &-real-content {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 99;
+
+    background: var(--main-bg);
+  }
+
+  &-content {
+    display: flex;
+    align-items: center;
+    padding: 0 32rpx;
+
+    &-left {
+      width: 0;
+      display: flex;
+      align-items: center;
+      --icon-color: var(--main-color);
+
+      &-arrow {
+        font-size: 48rpx;
+      }
+    }
+
+
+    &-center {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      font-weight: 600;
+      font-size: 44rpx;
+      overflow: hidden;
+
+      &_small {
+        font-size: 32rpx;
+      }
+    }
+
+    &-right {
+      width: 0;
+
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+    }
+  }
+}
+
+.title {
+  overflow: hidden;
+  padding-right: 80px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

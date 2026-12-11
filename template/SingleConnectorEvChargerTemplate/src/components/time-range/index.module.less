@@ -1,0 +1,35 @@
+.picker {
+  --picker-option-disabled-opacity: 1;
+  --picker-background-color: transparent;
+  --picker-option-font-size: 48rpx;
+  margin-bottom: 50rpx;
+
+  &.small {
+    width: 80%;
+    margin: 0 auto;
+  }
+}
+
+.title {
+  margin-top: 48rpx;
+  margin-bottom: 10rpx;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: space-evenly;
+  opacity: 0.7;
+
+  font-size: 28rpx;
+  font-weight: 500;
+
+  // 跨天时段的「次日」即时提示，跟在「结束时间」标题后
+  .nextDayHint {
+    margin-left: 8rpx;
+    padding: 0 8rpx;
+    border: 1px solid currentColor;
+    border-radius: 6rpx;
+    font-size: 22rpx;
+    line-height: 30rpx;
+  }
+}

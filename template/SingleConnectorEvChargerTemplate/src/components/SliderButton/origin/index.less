@@ -1,0 +1,84 @@
+:root .slider-button {
+  --btn-color: #FFFFFF;
+}
+:root[theme='dark'] .slider-button {
+  --btn-color: #F2F2F2;
+}
+.slider-button {
+  width: 100%;
+  padding: 0 36rpx;
+
+  --btn-size: 116rpx;
+  --padding-size: 6rpx;
+
+  &-disabled {
+    opacity: 0.3;
+    pointer-events: none;
+  }
+
+  &-container {
+    position: relative;
+    background: var(--btn-color);
+    border-radius: 120rpx;
+    overflow: hidden;
+    padding: var(--padding-size);
+  }
+
+  &-slider-container {
+    overflow: hidden;
+    border-radius: 58rpx;
+    // fix: ios overflow
+    -webkit-mask-image: linear-gradient(#fff, #fff);
+  }
+
+  &-slider {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    overflow: hidden;
+    width: 100%;
+    height: var(--btn-size);
+    border-radius: 58rpx;
+    background: #000;
+
+    transform: translateX(calc(-100% + var(--btn-size)));
+  }
+
+  &-thunder-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: var(--btn-size);
+    height: var(--btn-size);
+    border-radius: 50%;
+    z-index: 2;
+  }
+
+  &-filter-view {
+    flex-grow: 1;
+    height: 38rpx;
+    left: 16rpx;
+    top: 40rpx;
+    background: #41D980;
+    opacity: 0.5;
+    filter: blur(15.5px);
+  }
+
+
+  &-thunder {
+    font-size: 60rpx;
+    --icon-color: #41D980;
+  }
+
+  &-children-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    left: var(--btn-size);
+    top: 0;
+    right: 0;
+    height: 100%;
+  }
+}

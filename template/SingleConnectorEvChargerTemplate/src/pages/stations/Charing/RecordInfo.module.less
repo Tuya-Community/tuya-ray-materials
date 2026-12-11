@@ -1,0 +1,84 @@
+.electricityAndCostSubInfoContainer {
+  display: flex;
+  align-items: center;
+  // justify-content: center;
+  // justify-content: space-between;
+
+  justify-content: space-evenly;
+
+  // padding: 0 86rpx;
+  padding: 0 20rpx;
+
+  .subInfoItem {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    // &:not(:last-child) {
+    //   margin-right: 60rpx;
+    // }
+
+    .subInfoIcon {
+      width: 40rpx;
+      height: 40rpx;
+      margin-right: 8rpx;
+
+      font-size: 40rpx;
+      --icon-color: #41D980;
+    }
+
+    .subInfoText {
+      font-weight: bold;
+      font-size: 36rpx;
+      line-height: 42rpx;
+    }
+  }
+}
+
+.electricityAndCostMainInfoContainer {
+  display: flex;
+
+  .mainInfoItem {
+    flex: 1;
+    padding-left: 32rpx;
+
+    .mainInfoIntroduce {
+      display: flex;
+      align-items: center;
+      margin-bottom: 10rpx;
+
+      .mainInfoIcon {
+        width: 40rpx;
+        height: 40rpx;
+        margin-right: 8rpx;
+        font-size: 40rpx;
+        --icon-color: #41D980;
+      }
+
+      .mainInfoText {
+        font-size: 28rpx;
+        line-height: 34rpx;
+        opacity: 0.5;
+      }
+    }
+
+    .mainInfoContent {
+      display: flex;
+      align-items: baseline;
+
+      .mainInfoValue {
+        font-weight: bold;
+        font-size: 56rpx;
+        line-height: 76rpx;
+      }
+
+      .mainInfoUnit {
+        font-weight: bold;
+        font-size: 24rpx;
+        line-height: 28rpx;
+        margin-left: 4rpx;
+        opacity: 0.5;
+      }
+    }
+  }
+}

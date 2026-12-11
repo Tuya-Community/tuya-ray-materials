@@ -1,0 +1,77 @@
+.slider {
+  padding: 22rpx var(--cell-horizontal-padding, 16px) 62rpx;
+}
+.highlight {
+  color: var(--main-theme);
+}
+
+.icon {
+  --icon-color: var(--main-color);
+}
+
+.loading {
+  animation: rotate 1s linear 2;
+}
+
+@keyframes rotate {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.title {
+  font-weight: 500;
+}
+.label {
+  font-weight: normal;
+}
+
+.valueSwitch {
+  overflow: visible !important;
+}
+
+.numValue {
+  display: flex;
+  color: var(--cell-text-color, var(--app-B6-N1, #000));
+  font-weight: 500;
+
+  .numUnit {
+    font-size: 24rpx;
+    opacity: 0.5;
+    margin-left: 8rpx;
+    font-weight: normal;
+  }
+}
+
+.numValueRow {
+  display: flex;
+  align-items: center;
+  gap: 16rpx;
+  flex-direction: row-reverse;
+}
+
+.checkboxTitle {
+  display: flex;
+  align-items: center;
+  gap: 16rpx;
+}
+
+.outputLimitInactive {
+  opacity: 0.4;
+}
+
+.outputLimitNumValue {
+  color: var(--cell-text-color, var(--app-B6-N1, #000));
+  font-weight: 500;
+  opacity: 0.8;
+}
+
+.dialogInputTips {
+  --dialog-input-margin: 0 32rpx 28rpx;
+  --dialog-has-title-message-padding-top: 0;
+  --dialog-header-padding: 28rpx;
+}

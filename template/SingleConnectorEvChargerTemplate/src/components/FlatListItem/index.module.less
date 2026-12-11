@@ -1,0 +1,80 @@
+.flat-list-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 32rpx;
+  min-height: 136rpx;
+
+  // &-small-padding {
+  //   padding-top: 40rpx;
+  //   padding-bottom: 40rpx;
+  // }
+
+  &-disabled {
+    opacity: 0.3;
+  }
+
+  &-left {
+    min-height: 120rpx;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+  }
+
+  &-right {
+    min-height: 120rpx;
+    min-width: 148rpx;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding-left: 48rpx;
+    flex: 1;
+    overflow: hidden;
+
+    font-weight: bold;
+    font-size: 28rpx;
+    color: var(--main-sub-color);
+  }
+
+  &-title {
+    font-weight: 500;
+    font-size: 32rpx;
+    line-height: 40rpx;
+  }
+
+  &-subTitle {
+    font-weight: 400;
+    font-size: 24rpx;
+    line-height: var(--line-height, 36rpx);
+    margin-top: 8rpx;
+    opacity: 0.5;
+  }
+
+  &-arrow {
+    width: 44rpx;
+    height: 44rpx;
+    margin-left: 12rpx;
+    margin-right: -6rpx;
+    font-size: 44rpx;
+    --icon-color: var(--main-arrow-color);
+  }
+
+  &-value {
+    line-height: 40rpx;
+    text-align: right;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}
+
+.desc {
+  font-size: 28rpx;
+  line-height: 36rpx;
+  opacity: 0.5;
+  padding: 0 32rpx 32rpx;
+  margin-top: -20rpx;
+  // white-space: nowrap;
+  // text-overflow: ellipsis;
+  // overflow: hidden;
+}

@@ -1,0 +1,201 @@
+@keyframes slideRight {
+  0% {
+    transform: translateX(-200rpx);
+  }
+
+  100% {
+    transform: translateX(100vw);
+  }
+}
+
+.soc {
+  position: absolute;
+  top: 0;
+  left: 36rpx;
+  right: 36rpx;
+  height: 268rpx;
+}
+
+.socProgressBackground {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: var(--main-soc-track-bg);
+  border-radius: 46rpx;
+  overflow: hidden;
+
+  .socProgress {
+    width: 50%;
+    height: 100%;
+    background: linear-gradient(270deg, #2fbe6a 0%, #a8edc4 99%),
+      linear-gradient(270deg, #d9d9d9 0%, rgba(217, 217, 217, 0) 99%);
+  }
+
+  .socAnimateView {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 200rpx;
+    height: 100%;
+    background: linear-gradient(
+      270deg,
+      rgba(152, 255, 195, 0.35) 0%,
+      rgba(160, 255, 199, 0.3209) 8%,
+      rgba(241, 255, 247, 0) 99%
+    );
+    animation: slideRight 3s linear infinite;
+
+    &::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      transform: translateX(50%);
+
+      width: 1px;
+      border-right: 1px solid;
+      border-image: linear-gradient(
+          180deg,
+          rgba(210, 255, 229, 0) 0%,
+          #baffd7 48%,
+          rgba(210, 255, 229, 0) 100%
+        )
+        1;
+    }
+  }
+}
+
+.maxSocBg {
+  position: absolute;
+  top: 0;
+  left: 0;
+
+  width: 50%;
+  height: 100%;
+
+  border-right: 2px solid #2b794b;
+}
+
+.maxSoc {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 50%;
+  height: 100%;
+}
+
+.maxSocText {
+  position: absolute;
+  white-space: nowrap;
+  top: 0;
+  right: calc(0.5em + 1px);
+  transform: translate(100%, -100%);
+
+  display: flex;
+  align-items: center;
+
+  color: #3ad77b;
+
+  font-size: 28rpx;
+  font-weight: bold;
+  line-height: 36rpx;
+}
+.maxSocTextLeft {
+  right: -12rpx;
+  transform: translate(0, -100%);
+
+  .maxSocIcon {
+    order: 1;
+  }
+}
+.maxSocIcon {
+  --icon-color: #3ad77b;
+  transform: rotate(0.25turn);
+}
+
+.productImageContainer {
+  position: relative;
+  height: 340rpx;
+}
+
+.floorImage {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  transform: translateX(-45%);
+
+  height: 60rpx;
+}
+
+.floorLight {
+  position: absolute;
+  left: 50%;
+  bottom: 2rpx;
+  transform: translateX(-45%);
+
+  width: 924rpx;
+  height: 68rpx;
+
+  background: radial-gradient(
+    29% 38% at 50% 50%,
+    rgba(0, 215, 124, 0.42) 0%,
+    rgba(115, 255, 129, 0) 100%
+  );
+
+  filter: blur(16rpx);
+}
+
+.carImage {
+  position: absolute;
+  top: 56rpx;
+  right: 50%;
+  transform: translateX(276rpx);
+
+  height: 272rpx;
+}
+
+.carLight {
+  position: absolute;
+  top: 136rpx;
+  right: 50%;
+  transform: translateX(-50rpx);
+
+  width: 20px;
+  height: 38px;
+  opacity: 0.8;
+
+  background: #50ffc0;
+
+  filter: blur(50px);
+}
+
+.tempBadge {
+  position: absolute;
+  top: 16rpx;
+  left: 52rpx;
+  display: flex;
+  align-items: center;
+  gap: 8rpx;
+  padding: 8rpx 20rpx;
+  background: var(--main-temp-badge-bg);
+  backdrop-filter: blur(8rpx);
+  border-radius: 32rpx;
+  z-index: 1;
+}
+
+.tempIcon {
+  width: 18rpx;
+  height: 30rpx;
+  flex-shrink: 0;
+}
+
+.tempText {
+  font-size: 24rpx;
+  font-weight: 500;
+  color: #fff;
+  white-space: nowrap;
+  line-height: 32rpx;
+}

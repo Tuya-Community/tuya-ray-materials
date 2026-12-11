@@ -1,0 +1,469 @@
+.view {
+  position: relative;
+  flex: 1;
+}
+
+.scheduleAreaContainer {
+  .unavailableReason {
+    margin: 24rpx 32rpx 0;
+    font-size: 28rpx;
+    line-height: 40rpx;
+    opacity: 0.6;
+  }
+  .scheduleAreaTitle {
+    border-top: 1px solid var(--main-bg-10);
+    font-weight: bold;
+    font-size: 32rpx;
+    line-height: 38rpx;
+    text-align: left;
+    padding-top: 68rpx;
+    margin: 32rpx 32rpx 0;
+
+    text:first-of-type {
+      opacity: 0.5;
+    }
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .emptyViewContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 84rpx;
+
+    .emptyViewImg {
+      width: 324rpx;
+      height: 324rpx;
+    }
+
+    .emptyViewText {
+      padding: 0 120rpx;
+      text-align: center;
+      font-size: 28rpx;
+      line-height: 40rpx;
+      opacity: 0.5;
+      margin-bottom: 32rpx;
+    }
+
+    :global(.smart-button--normal) {
+      padding: 0 44rpx;
+    }
+  }
+
+  .scheduleList {
+    padding: 0 32rpx;
+
+    :global(.smart-swipe-cell__right) {
+      display: flex;
+      align-items: center;
+    }
+
+    .scheduleItem {
+      position: relative;
+      background: var(--main-card-bg);
+      border-radius: 24rpx;
+      margin-top: 20rpx;
+      padding: 32rpx 0;
+
+      .scheduleName {
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        font-weight: 600;
+      }
+
+      .editButton {
+        min-width: 32rpx;
+        font-size: 32rpx;
+        --icon-color: var(--main-color);
+        margin-left: 12rpx;
+      }
+
+      > .deleteIcon {
+        position: absolute;
+        top: 48rpx;
+        right: -96rpx;
+      }
+
+      &.scheduleItemEditing {
+        transform: translateX(-96rpx);
+      }
+    }
+
+    &.scheduleListV2 {
+      .scheduleItem {
+        margin-top: 20rpx;
+      }
+    }
+  }
+}
+
+.scheduleHeader {
+  display: flex;
+  padding: 0 32rpx;
+  justify-content: space-between;
+  overflow: hidden;
+}
+
+.scheduleHeaderV2 {
+  align-items: center;
+  padding: 0;
+}
+
+.scheduleInfo {
+  // flex: 1;
+  overflow: hidden;
+}
+
+.scheduleInfoV2 {
+  flex: 1;
+}
+
+.edit {
+  color: var(--main-theme);
+  font-size: 28rpx;
+  font-weight: normal;
+}
+
+.triangle {
+  height: 96rpx;
+  margin-left: 80rpx;
+  width: 120rpx;
+  min-width: 120rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  --icon-color: var(--main-color);
+}
+
+.scheduleTitle {
+  display: flex;
+  align-items: center;
+  // padding-right: 232rpx;
+}
+
+.scheduleWeekInfo {
+  margin: 12rpx 0 0;
+  font-weight: 500;
+  font-size: 28rpx;
+  line-height: 36rpx;
+  opacity: 0.5;
+}
+
+// 「仅一次」倒计时提醒：position: absolute 浮在 scheduleHeader 自然空白处，
+// 不占据正常布局，与副标题 .scheduleWeekInfo 左对齐（同一 32rpx 缩进），
+// 文字样式参考「仅一次」副标题（opacity 0.5 灰度 + 28rpx 字号 + 500 字重）。
+// 父容器 .scheduleItem 自带 position: relative，可直接以其为定位上下文。
+.onceReminder {
+  position: absolute;
+  left: 32rpx;
+  // V1 (legacy) 默认偏移：scheduleItem padding-top 32 + scheduleName 默认行高约 36 + weekInfo margin-top 12 + weekInfo line-height 36
+  top: 116rpx;
+  font-size: 28rpx;
+  line-height: 36rpx;
+  font-weight: 500;
+  opacity: 0.5;
+  white-space: nowrap;
+}
+
+// V2 (modern) 视图下 scheduleName 显式 line-height 44rpx，scheduleItem padding 32rpx，
+// 因此 top 偏移 = 32 + 44 + 12 + 36 = 124rpx。
+.onceReminderV2 {
+  top: 124rpx;
+}
+
+.periodTop {
+  height: 32rpx;
+  border-bottom: 0.5px solid var(--main-color);
+  opacity: 0.1;
+  margin-bottom: 12rpx;
+  margin-left: 32rpx;
+  margin-right: 32rpx;
+}
+
+.periodTopV2 {
+  margin: 32rpx 0 24rpx;
+}
+
+.period {
+  position: relative;
+  background: var(--main-card-sub-bg);
+  border-radius: 24rpx;
+  padding: 32rpx;
+  margin: 20rpx 32rpx 0;
+}
+
+.periodContent {
+  min-width: 0;
+}
+
+.scheduleItemV2 {
+  padding: 32rpx !important;
+  background: var(--main-card-bg);
+
+  .scheduleName {
+    font-size: 36rpx;
+    line-height: 44rpx;
+  }
+
+  .scheduleWeekInfo {
+    margin-top: 12rpx;
+    font-size: 28rpx;
+    line-height: 36rpx;
+  }
+
+  > .deleteIcon {
+    top: 48rpx;
+  }
+}
+
+.scheduleActions {
+  display: flex;
+  align-items: center;
+  gap: 32rpx;
+  margin-left: 24rpx;
+}
+
+.moreButton {
+  width: 40rpx;
+  height: 40rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 40rpx;
+  transform: rotate(90deg);
+  --icon-color: var(--main-color);
+}
+
+.periodDisabled {
+  opacity: 0.5;
+}
+
+.periodAddDisabled {
+  opacity: 0.5;
+}
+
+.periodV2 {
+  min-height: 164rpx;
+  margin: 20rpx 0 0;
+  padding: 32rpx;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--main-period-bg);
+
+  .times {
+    .timeInfo {
+      .timeInfoValue {
+        font-size: 32rpx;
+        line-height: 40rpx;
+      }
+    }
+  }
+
+  .tag {
+    margin-top: 24rpx;
+  }
+}
+
+.periodContentV2 {
+  flex: 1;
+  padding-right: 24rpx;
+}
+
+.periodAdd {
+  height: 112rpx;
+  border-radius: 20rpx;
+  background: rgba(60, 130, 245, 0.2);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28rpx;
+  font-weight: 500;
+  color: var(--main-theme);
+  --icon-color: var(--main-theme);
+
+  margin: 20rpx 32rpx 0;
+
+  :global(.smart-icon) {
+    transform: rotate(0.125turn);
+    margin-right: 10rpx;
+  }
+}
+
+.periodAddV2 {
+  margin: 20rpx 0 0;
+  border-radius: 20rpx;
+}
+
+.tag {
+  display: flex;
+  align-items: center;
+
+  margin-top: 24rpx;
+  font-size: 28rpx;
+  font-weight: 500;
+
+  .icon {
+    font-size: 32rpx;
+    margin-right: 8rpx;
+  }
+
+  .value {
+    margin-left: 0.5em;
+    margin-right: 4rpx;
+    font-weight: bold;
+  }
+
+  .label {
+    opacity: 0.5;
+  }
+
+  .unit {
+    opacity: 0.5;
+    font-size: 20rpx;
+    font-weight: normal;
+    margin-top: 4rpx;
+  }
+}
+
+.times {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+
+  .timeInfo {
+    text-align: left;
+    // 跨天角标以上标形式绝对定位在结束时间右上，需要定位上下文
+    position: relative;
+
+    .timeInfoValue {
+      font-weight: bold;
+      font-size: 40rpx;
+      line-height: 48rpx;
+    }
+  }
+
+  .separator {
+    width: 32rpx;
+    height: 1px;
+    background: var(--main-separator-bg);
+    margin: 0 20rpx;
+  }
+
+  // 跨天时段（结束时刻落在起始日的次日）的「次日」角标。
+  //
+  // 以**上标**形式绝对定位在结束时间右上：
+  //   - 零行内占位 ⇒ 12 小时制 / 英文 / V2（右侧有 Switch）下都不会把时间行挤到换行
+  //     （实测 12 小时制中文下，行内方案会换行并左对齐到开始时间下方，读起来像在修饰开始时间）
+  //   - 绑在结束时间的 .timeInfo 上，语义明确
+  .nextDayTag {
+    position: absolute;
+    left: 100%;
+    top: -6rpx;
+    margin-left: 8rpx;
+    padding: 0 8rpx;
+    border-radius: 6rpx;
+    font-size: 20rpx;
+    line-height: 28rpx;
+    font-weight: 500;
+    opacity: 0.6;
+    border: 1px solid currentColor;
+    white-space: nowrap;
+  }
+}
+
+.bell {
+  position: absolute;
+  top: 32rpx;
+  right: 32rpx;
+
+  --icon-color: var(--main-theme);
+  font-size: 28rpx;
+  padding: 10rpx;
+  border-radius: 50%;
+  background: rgba(60, 130, 245, 0.2);
+}
+
+.bellV2 {
+  position: static;
+  padding: 0;
+  margin-left: 12rpx;
+  border-radius: 0;
+  background: transparent;
+  font-size: 24rpx;
+}
+
+.notification {
+  position: absolute;
+  top: 32rpx;
+  right: 32rpx;
+  width: 24rpx;
+  height: 24rpx;
+}
+
+.notificationV2 {
+  position: static;
+  flex: 0 0 24rpx;
+  margin-left: 12rpx;
+}
+
+.addButtonContainer {
+  position: fixed;
+  bottom: 142rpx;
+  right: 32rpx;
+  z-index: 1000;
+
+  &::after {
+    content: '';
+    display: block;
+    height: constant(safe-area-inset-bottom);
+    /* 兼容 iOS < 11.2 */
+    height: env(safe-area-inset-bottom);
+    /* 兼容 iOS >= 11.2 */
+  }
+
+  .addButton {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 102rpx;
+    height: 102rpx;
+    background: var(--main-theme);
+    border-radius: 50%;
+
+    font-size: 72rpx;
+    --icon-color: #fff;
+  }
+}
+
+.deleteIcon {
+  width: 64rpx;
+  height: 64rpx;
+  border-radius: 50%;
+  background: #F04C4C;
+
+  position: relative;
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    width: 32rpx;
+    height: 5rpx;
+    border-radius: 32rpx;
+    background: #fff;
+  }
+
+}
+.emptyBtn {
+  margin-bottom: 32rpx;
+}

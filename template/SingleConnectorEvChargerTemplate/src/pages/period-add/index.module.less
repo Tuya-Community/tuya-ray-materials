@@ -1,0 +1,76 @@
+.homeContainer {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+
+  &.viewAutoHeight {
+    height: auto;
+  }
+}
+
+.content {
+  flex: 1;
+  padding-top: 32rpx;
+
+  :global(.smart-checkbox__icon) {
+    border-width: 1px;
+  }
+}
+
+.title {
+  font-size: 32rpx;
+  font-weight: 600;
+  color: var(--main-color);
+  opacity: 0.5;
+  margin: 0 32rpx 16rpx;
+}
+
+.input+.title {
+  margin-top: 32rpx;
+}
+
+.footerPlaceholder {
+  padding: 32rpx;
+  padding-top: 16rpx;
+
+  &::before {
+    content: '';
+    display: block;
+    height: 96rpx;
+  }
+
+  &::after {
+    content: '';
+    display: block;
+    height: constant(safe-area-inset-bottom);
+    /* 兼容 iOS < 11.2 */
+    height: env(safe-area-inset-bottom);
+    /* 兼容 iOS >= 11.2 */
+  }
+}
+.footer {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 32rpx;
+  padding-top: 16rpx;
+  background: var(--main-bg);
+
+  --button-normal-font-size: 32rpx;
+
+  &::after {
+    content: '';
+    display: block;
+    height: constant(safe-area-inset-bottom);
+    /* 兼容 iOS < 11.2 */
+    height: env(safe-area-inset-bottom);
+    /* 兼容 iOS >= 11.2 */
+  }
+}
+
+.delete {
+  font-weight: 600;
+  color: #F04C4C;
+  white-space: nowrap;
+}

@@ -1,0 +1,51 @@
+.container {
+  flex: 1;
+  min-height: 0;
+  padding: 32rpx;
+  box-sizing: border-box;
+}
+
+.message {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 32rpx;
+  text-align: center;
+}
+
+.record {
+  background: var(--main-card-bg);
+  border-radius: 24rpx;
+  margin-bottom: 20rpx;
+  overflow: hidden;
+}
+
+.timeline { display: flex; margin: 32rpx; }
+.markerColumn { width: 40rpx; margin-right: 4rpx; display: flex; flex-direction: column; align-items: center; }
+.startPoint { margin-top: 14rpx; width: 8rpx; height: 8rpx; border-radius: 50%; border: 2rpx solid var(--main-color); }
+.line { width: 0; flex: 1; min-height: 62rpx; margin: 6rpx 0; opacity: .2; border: 1rpx dashed var(--main-color); }
+.endPoint { width: 8rpx; height: 8rpx; border-radius: 50%; background: var(--main-color); }
+.times { display: flex; flex-direction: column; }
+.timeTitle { font-size: 24rpx; line-height: 32rpx; opacity: .5; }
+.time { margin: 8rpx 0 24rpx; font-size: 32rpx; line-height: 36rpx; font-weight: 600; }
+.time:last-child { margin-bottom: 0; }
+.failure { color: #ff5151; }
+.summary { display: flex; gap: 32rpx; align-items: center; margin: 0 32rpx; min-height: 100rpx; border-top: 1rpx solid var(--main-sub-color); font-size: 28rpx; font-weight: 700; }
+.history { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+.historyTabs { display: flex; margin: 24rpx 32rpx 0; border-radius: 16rpx; background: var(--main-card-bg); overflow: hidden; }
+.historyTabs text { flex: 1; text-align: center; padding: 16rpx 0; font-size: 28rpx; }
+.historyTabActive { color: var(--main-theme); font-weight: 600; }
+.statistics { flex: 1; min-height: 0; display: flex; flex-direction: column; padding: 40rpx 32rpx; }
+.statisticsTitle { font-size: 28rpx; opacity: .6; }
+.statisticsTotal { font-size: 52rpx; font-weight: 700; margin: 16rpx 0; }
+.chart, .chartMessage { flex: 1; min-height: 220rpx; display: flex; align-items: flex-end; padding-bottom: 36rpx; }
+.chartMessage { align-items: center; justify-content: center; text-align: center; opacity: .6; }
+.chartColumn { flex: 1; height: 100%; display: flex; justify-content: flex-end; align-items: center; flex-direction: column; position: relative; }
+.chartBar { width: 60%; min-width: 2rpx; background: var(--main-theme); border-radius: 4rpx 4rpx 0 0; }
+.chartLabel { position: absolute; bottom: -32rpx; font-size: 20rpx; opacity: .6; }
+.dateChoose, .periods { display: flex; align-items: center; justify-content: space-around; padding: 24rpx 0; }
+.dateChoose { font-size: 32rpx; }
+.periods { font-size: 28rpx; }
+.periodActive { color: var(--main-theme); font-weight: 600; }

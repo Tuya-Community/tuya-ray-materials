@@ -1,0 +1,97 @@
+.more {
+    padding: 40rpx 0;
+    margin: 0 32rpx;
+    border-top: 1px solid var(--main-bg-10);
+
+    --tabs-card-padding: 8rpx;
+    --tab-font-size: 24rpx;
+    --font-weight-bold: 500;
+    --tabs-card-active-border-radius: 30rpx;
+    --tabs-card-border-radius: 30rpx;
+    --tabs-card-background-color: var(--main-bg-10);
+}
+
+.item {
+    border-top: 1px solid var(--main-bg-10);
+    min-height: 120rpx;
+    padding: 0;
+    margin: 0 32rpx;
+}
+
+.box {
+    padding: 0 32rpx 40rpx;
+}
+
+.inputWarp {
+    position: relative;
+}
+
+.inputUnit {
+    position: absolute;
+    top: 50%;
+    right: 32rpx;
+    transform: translateY(-50%);
+    opacity: 0.5;
+    font-size: 32rpx;
+    line-height: 40rpx;
+    font-weight: 500;
+}
+
+
+.input {
+    width: auto;
+
+    background-color: var(--main-card-sub-bg);
+    color: var(--app-B6-N1, var(--main-num-color));
+    height: 104rpx;
+    font-size: 32rpx;
+    line-height: 112rpx;
+    padding: 0 calc(32rpx + 2em) 0 32rpx;
+    border-radius: 24rpx;
+    border: none;
+
+    &::before,
+    &::after {
+        border: 0;
+        box-shadow: none;
+    }
+}
+
+.desc {
+    opacity: 0.5;
+    font-size: 28rpx;
+    font-weight: 500;
+    line-height: 36rpx;
+    margin-top: 40rpx;
+    margin-bottom: 24rpx;
+}
+
+.tags {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    margin: -8rpx;
+}
+
+.tagItem {
+    padding: 8rpx;
+}
+
+.tag {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--main-card-sub-bg);
+    border: 1px solid transparent;
+
+    min-height: 88rpx;
+    border-radius: 110rpx;
+
+    padding: 0 16rpx;
+    text-align: center;
+}
+
+.tagActive {
+    color: #3C82F5;
+    background: rgba(60, 130, 245, 0.2);
+    border-color: #3C82F5;
+}

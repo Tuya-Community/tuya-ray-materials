@@ -1,0 +1,17 @@
+{
+  "type": "panel-app",
+  "i18n": false,
+  "description": "Single-connector EV charger panel template",
+  "miniprogramRoot": "./dist/tuya",
+  "dependencies": {
+    "BaseKit": "3.6.2",
+    "MiniKit": "3.1.0",
+    "DeviceKit": "3.0.2",
+    "BizKit": "3.0.6",
+    "HomeKit": "3.0.3"
+  },
+  "baseversion": "2.30.22",
+  "projectname": "Single-connector EV charger",
+  "devMode": "ray",
+  "compileType": "miniprogram"
+}

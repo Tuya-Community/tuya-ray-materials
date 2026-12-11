@@ -1,0 +1,167 @@
+.plugAndChargeTipsContainer {
+  padding: 0 40rpx;
+  // margin-top: 104rpx;
+}
+
+.plugAndChargeMainTip {
+  font-weight: 600;
+  font-size: 48rpx;
+  line-height: 58rpx;
+  text-align: center;
+  color: #41D980;
+}
+
+.plugAndChargeSubTip {
+  margin-top: 16rpx;
+  font-size: 32rpx;
+  line-height: 38rpx;
+  text-align: center;
+}
+
+
+.sliderTip {
+  padding: 32rpx 0 36rpx;
+  font-weight: 600;
+  font-size: 40rpx;
+  line-height: 48rpx;
+  // 保持和没提示的时候按钮位置不变
+  min-height: 116rpx;
+  text-align: center;
+  color: #41D980;
+}
+
+.sliderButton {
+  // margin-bottom: 32rpx;
+  margin-bottom: 4vh;
+}
+// @media screen and (min-height: 668px) {
+//   .sliderButton {
+//     margin-bottom: 60rpx;
+//   }
+// }
+// @media screen and (min-height: 801px) {
+//   .sliderButton {
+//     margin-bottom: 80rpx;
+//   }
+// }
+
+.sliderButtonO {
+  margin-top: 116rpx;
+}
+
+// 小屏:压缩按钮区装饰性间距,优先保产品图高度
+@media screen and (max-height: 700px) {
+  .sliderButtonO {
+    margin-top: 32rpx;
+  }
+  .sliderTip {
+    min-height: auto;
+    padding: 16rpx 0 20rpx;
+  }
+}
+
+.sliderContentText,
+.sliderContentTextWithSchedule {
+  font-size: 28rpx;
+  font-weight: bold;
+  color: #000;
+}
+
+.sliderContentTextWithSchedule {
+  text-align: center;
+  margin-left: 40rpx;
+}
+
+
+.sliderContentText {
+  font-size: 40rpx;
+}
+
+.sliderScheduleText {
+  color: #41D980;
+  margin: 0 8rpx;
+}
+
+@keyframes flash {
+  0% {
+    // opacity: 0;
+    transform: translateX(0);
+  }
+
+  100% {
+    // opacity: 1;
+    transform: translateX(20rpx);
+  }
+}
+
+.sliderContentTextWithSchedule + .right {
+  margin-left: 10rpx;
+  margin-right: 40rpx;
+}
+
+.right {
+  --icon-color: #000;
+  font-size: 32rpx;
+
+  display: flex;
+  align-items: center;
+  margin-left: 40rpx;
+  animation: flash 1s linear infinite;
+}
+
+.rightDisabled {
+  animation: none;
+}
+
+.right1 {
+  opacity: 0.8;
+}
+
+.right2 {
+  margin-left: -16rpx;
+  opacity: 0.3;
+}
+
+.dialogMsg {
+  color: var(--dialog-message-text-color, var(--app-B4-N1, #000));
+  font-size: var(--dialog-message-font-size, 32rpx);
+  // line-height: var(--dialog-message-line-height, 40rpx);
+  max-height: var(--dialog-message-max-height, 60vh);
+  padding: var(--dialog-message-padding, 48rpx);
+  text-align: center;
+  overflow-y: auto;
+  color: var(--dialog-has-title-message-text-color, var(--app-B4-N3, rgba(0, 0, 0, .5)));
+  font-size: var(--dialog-has-title-message-font-size, 14px);
+  padding-top: var(--dialog-has-title-message-padding-top, 8px);
+  padding-bottom: 40rpx;
+  word-wrap: break-word;
+}
+
+.dialogCheck {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0 48rpx 48rpx;
+  --checkbox-label-color: var(--main-color-50);
+
+  :global(.smart-checkbox__icon) {
+    border-width: 1px;
+  }
+}
+
+.containerWithBtn {
+  display: flex;
+  // 可伸展但不可压缩:小屏时由产品图收缩让位,按钮区始终完整在视口内
+  flex: 1 0 auto;
+  flex-direction: column;
+  justify-content: flex-end;
+  z-index: 1;
+}
+.containerWithoutBtn {
+  flex: 1 0 auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  z-index: 1;
+}

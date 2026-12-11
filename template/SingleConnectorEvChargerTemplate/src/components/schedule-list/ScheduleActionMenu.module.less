@@ -1,0 +1,73 @@
+.actionMenuMask {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 1;
+}
+
+.actionMenu {
+  position: absolute;
+  top: 48rpx;
+  right: 136rpx;
+  z-index: 2;
+  width: 236rpx;
+  padding: 24rpx 46rpx;
+  border-radius: 32rpx;
+  background: var(--popup-background-color);
+  box-shadow: 0 8rpx 30rpx rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 30rpx;
+  box-sizing: border-box;
+}
+
+.actionMenuItem {
+  display: flex;
+  align-items: center;
+  gap: 16rpx;
+  color: var(--main-color);
+  font-size: 32rpx;
+  font-weight: 600;
+  line-height: 34rpx;
+}
+
+.actionMenuEditIcon {
+  font-size: 48rpx;
+  --icon-color: var(--main-color);
+}
+
+.actionMenuDeleteText {
+  color: #F04C4C;
+}
+
+.actionMenuDeleteIcon {
+  width: 48rpx;
+  height: 48rpx;
+  position: relative;
+  flex: 0 0 48rpx;
+
+  &::before {
+    content: "";
+    position: absolute;
+    left: 13rpx;
+    top: 18rpx;
+    width: 22rpx;
+    height: 24rpx;
+    border-radius: 3rpx;
+    background: #F04C4C;
+  }
+
+  &::after {
+    content: "";
+    position: absolute;
+    left: 11rpx;
+    top: 11rpx;
+    width: 26rpx;
+    height: 6rpx;
+    border-radius: 6rpx;
+    background: #F04C4C;
+    box-shadow: 8rpx -6rpx 0 -2rpx #F04C4C;
+  }
+}

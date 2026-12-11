@@ -1,0 +1,125 @@
+.warning {
+  --icon-color: #F04C4C;
+  font-size: 44rpx;
+  margin-right: 16rpx;
+
+  // 填感叹号
+  background-image: linear-gradient(180deg, #fff 0%, #fff 100%);
+  background-size: 60% 60%;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.box {
+  --icon-color: var(--main-border-color);
+  // --notice-bar-text-color: var(--main-color);
+  // --notice-bar-background-error-color: var(--main-bg-08);
+  // --notice-bar-icon-size: 44rpx;
+  // --notice-bar-right-icon-color: var(--main-bg-20);
+  // --notice-bar-height: 92rpx;
+
+  padding: 0 32rpx;
+
+  position: absolute;
+  top: 32rpx;
+  left: 0;
+  right: 0;
+
+  z-index: 1;
+}
+
+@keyframes upin {
+  from {
+    opacity: 0;
+    transform: translateY(-20rpx);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.item {
+  display: flex;
+  align-items: center;
+
+  height: 92rpx;
+  border-radius: 86rpx;
+
+  padding-left: 30rpx;
+  padding-right: 32rpx;
+  animation: upin 0.3s 1;
+
+  font-size: 28rpx;
+
+  background: linear-gradient(0deg, var(--main-bg-20), var(--main-bg-20)), var(--main-bg);
+
+  box-shadow: 2px 5px 14px 0px rgba(0, 0, 0, 0.08);
+}
+
+.item+.item {
+  margin-top: 24rpx;
+}
+
+.text {
+  flex: 1;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+
+.close {
+  --icon-color: var(--main-bg-20);
+  // transform: rotate(0.125turn);
+  font-size: 36rpx;
+}
+
+.popBox {
+  padding: 32rpx;
+
+  &::after {
+    content: '';
+    display: block;
+    height: constant(safe-area-inset-bottom);
+    /* 兼容 iOS < 11.2 */
+    height: env(safe-area-inset-bottom);
+    /* 兼容 iOS >= 11.2 */
+  }
+
+  .item {
+    height: auto;
+    min-height: 110rpx;
+    border-radius: 32rpx;
+    padding-top: 24rpx;
+    padding-bottom: 24rpx;
+  }
+
+  .text {
+    white-space: normal;
+    word-break: break-word;
+  }
+}
+.popScroll {
+  height: 70vh;
+}
+
+.popTitle {
+  height: 112rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+
+  position: relative;
+  font-weight: 500;
+
+  .close {
+    position: absolute;
+    top: 50%;
+    left: 48rpx;
+    transform: translateY(-50%);
+    font-size: 40rpx;
+    --icon-color: var(--main-bg-90);
+  }
+}

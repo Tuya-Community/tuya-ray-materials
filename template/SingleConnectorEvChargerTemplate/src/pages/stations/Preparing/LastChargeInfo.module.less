@@ -1,0 +1,50 @@
+.placeholder {
+    // height: 84rpx;
+    // 与三行充电信息区等高(顶部padding 32rpx + 三行约208rpx + 底部4vh),
+    // 保证有/无记录两态产品图位置一致
+    height: calc(240rpx + 4vh);
+    flex-shrink: 0;
+}
+.chargeInfoContainer {
+    padding: 32rpx 32rpx 0;
+    padding-bottom: 4vh;
+    flex-shrink: 0;
+}
+.chargeInfoItem {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.chargeInfoItem + .chargeInfoItem {
+    padding-top: 20rpx;
+}
+.chargeInfoLabel {
+    font-weight: 500;
+    font-size: 32rpx;
+    line-height: 40rpx;
+    opacity: 0.5;
+    white-space: nowrap;
+}
+
+.chargeInfoRight {
+    display: flex;
+    align-items: baseline;
+    justify-content: flex-end;
+    overflow: hidden;
+}
+.chargeInfoValue {
+    font-weight: bold;
+    font-size: 40rpx;
+    line-height: 56rpx;
+    margin-left: 4rpx;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.chargeInfoUnit {
+    font-weight: bold;
+    font-size: 24rpx;
+    line-height: 28rpx;
+    margin-left: 4rpx;
+    opacity: 0.5;
+}

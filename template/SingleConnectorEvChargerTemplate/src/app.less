@@ -1,0 +1,175 @@
+page {
+  background: var(--main-bg);
+  color: var(--main-color);
+  font-size: 32rpx;
+  font-family: SF UI Display,PingFang SC,Source Han Sans CN,Robot,Helvetica Neue,STHeiti,Microsoft Yahei,Tahoma,Simsun,sans-serif;
+
+  --main-theme: var(--app-M1, #3678E3);
+  --main-light-text-color: #fff;
+
+  // --tabbar-item-font-size: 20rpx;
+  // --tabbar-item-icon-size: 56rpx;
+  // --tabbar-item-margin-bottom: 4rpx;
+  --tabbar-item-font-size: 10px;
+  --tabbar-item-icon-size: 28px;
+  --tabbar-item-margin-bottom: 2px;
+  --tabbar-item-active-color: var(--main-color);
+  --tabbar-border-color: transparent;
+
+  --button-primary-background-color: var(--main-theme);
+  --button-primary-border-color: var(--main-theme);
+  --checkbox-checked-icon-color: var(--main-theme);
+  --calendar-day-height: 68rpx;
+  --calendar-header-title-height: 92rpx;
+  --calendar-header-icon-bg-color: var(--main-card-bg1);
+  --dialog-confirm-color: var(--main-theme);
+  --switch-height: 52rpx;
+  --switch-width: 92rpx;
+  --switch-node-size: 52rpx;
+  --switch-border: 4rpx;
+  --switch-on-background-color: var(--main-theme);
+  --switch-node-box-shadow: none;
+  --dialog-input-background-color: var(--main-card-bg1);
+  --dialog-confirm-font-weight: 600;
+  --checkbox-size: 36rpx;
+  --pagecontainer-overlay-color: rgba(0, 0, 0, 0.7);
+  --empty-image-height: 324rpx;
+  --empty-title-margin-top: 0;
+}
+
+scroll-view {
+  -webkit-overflow-scrolling: touch;
+}
+
+:root page {
+  --main-bg: #F3F3F3;
+  --main-color: #000;
+  --main-color-30: rgba(0, 0, 0, 0.3);
+  --main-color-50: rgba(0, 0, 0, 0.5);
+  --main-color-60: rgba(0, 0, 0, 0.6);
+  --main-color-06: rgba(0, 0, 0, 0.06);
+  --main-num-color: rgba(0, 0, 0, 0.9);
+  --main-sub-color: rgba(0, 0, 0, 0.72);
+  --main-arrow-color: rgba(0, 0, 0, 0.3);
+  --main-card-bg: #fff;
+  --main-card-sub-bg: rgba(0, 0, 0, 0.1);
+  --main-card-bg1: rgba(0,0,0,0.05);
+  --main-separator-bg: rgba(0, 0, 0, 0.5);
+  --main-border-color: rgba(0, 0, 0, 0.2);
+  --main-bg-08: rgba(0, 0, 0, 0.08);
+  --main-bg-20: rgba(0, 0, 0, 0.2);
+  --main-bg-90: rgba(0, 0, 0, 0.9);
+  --main-bg-10: rgba(0, 0, 0, 0.1);
+  --main-bg-15: rgba(0, 0, 0, 0.15);
+
+  --step-volume-color: #DCE5FF;
+  --input-holder-color: rgba(0, 0, 0, 0.05);
+  --add-time-bg-color: rgba(208, 208, 208, 0.15);
+
+  --tabbar-background-color: #fff;
+  --tabbar-item-text-color: rgba(0,0,0,0.4);
+  --switch-background-color: rgba(0, 0, 0, 0.08);
+
+  --main-card-bg2: #FFFFFF;
+  --main-phase-label-color: rgba(65, 217, 128, 0.2);
+  --main-soc-track-bg: rgba(0, 0, 0, 0.15);
+  --main-temp-badge-bg: rgba(0, 0, 0, 0.1);
+  --main-period-bg: #F6F7FB;
+  --popup-background-color: #FFFFFF;
+  --tabs-card-background-color: rgba(0, 0, 0, 0.08);
+}
+
+:root[theme='dark'] page {
+  --main-bg: #000;
+  --main-color: #fff;
+  --main-color-30: rgba(255, 255, 255, 0.3);
+  --main-color-50: rgba(255, 255, 255, 0.5);
+  --main-color-60: rgba(255, 255, 255, 0.6);
+  --main-color-06: rgba(255, 255, 255, 0.06);
+  --main-num-color: rgba(255, 255, 255, 0.9);
+  --main-sub-color: rgba(255, 255, 255, 0.72);
+  --main-arrow-color: rgba(255, 255, 255, 0.3);
+  --main-card-bg: rgba(255, 255, 255, 0.1);
+  --main-card-sub-bg: rgba(255, 255, 255, 0.1);
+  --main-card-bg1: rgba(255, 255, 255, 0.05);
+  --main-separator-bg: rgba(255, 255, 255, 0.5);
+  --main-border-color: rgba(255, 255, 255, 0.2);
+  --main-bg-08: rgba(255, 255, 255, 0.08);
+  --main-bg-20: rgba(255, 255, 255, 0.2);
+  --main-bg-90: rgba(255, 255, 255, 0.9);
+  --main-bg-10: rgba(255, 255, 255, 0.1);
+  --main-bg-15: rgba(255, 255, 255, 0.15);
+
+  --step-volume-color: rgba(255, 255, 255, 0.1);
+  --input-holder-color: rgba(255, 255, 255, 0.1);
+  --add-time-bg-color: rgba(255, 255, 255, 0.1);
+
+  --tabbar-background-color: #000;
+  --tabbar-item-text-color: rgba(255,255,255,0.4);
+  --action-sheet-footer-padding-color: rgba(255, 255, 255, 0.05);
+  --calendar-day-disabled-color: rgba(255,255,255,0.3);
+  --switch-background-color: rgba(255, 255, 255, 0.2);
+  --tabs-card-background-color: rgba(255, 255, 255, 0.2);
+  --tabs-card-active-background-color: #fff;
+  --tabs-card-text-active-color: #000;
+  --popup-background-color: #333;
+  --hairline-color: rgba(255, 255, 255, 0.1);
+  --tabs-card-text-color: #fff;
+  --checkbox-border-color: rgba(229, 229, 229, 0.4);
+
+  --main-card-bg2: rgba(255, 255, 255, 0.15);
+  --main-phase-label-color: rgba(255, 255, 255, 0.15);
+  --main-soc-track-bg: linear-gradient(270deg, rgba(217, 217, 217, 0.15) 0%, rgba(217, 217, 217, 0) 100%);
+  --main-temp-badge-bg: rgba(255, 255, 255, 0.15);
+  --main-period-bg: rgba(255, 255, 255, 0.1);
+}
+
+input {
+  caret-color: var(--main-theme) !important;
+}
+
+// UI 确认，不需要勾选样式，点击直接修改即可
+.smart-action-sheet__icon {
+  display: none;
+}
+
+
+.hover-class__button-press-1 {
+  opacity: 0.1;
+}
+
+.hover-class__button-press-2 {
+  opacity: 0.2;
+}
+
+.hover-class__button-press-3 {
+  opacity: 0.3;
+}
+
+.hover-class__button-press-4 {
+  opacity: 0.4;
+}
+
+.hover-class__button-press-5 {
+  opacity: 0.5;
+}
+
+.hover-class__button-press-6 {
+  opacity: 0.6;
+}
+
+.hover-class__button-press-7 {
+  opacity: 0.7;
+}
+
+.hover-class__button-press-8 {
+  opacity: 0.8;
+}
+
+.hover-class__button-press-9 {
+  opacity: 0.9;
+}
+
+.hover-class__button-press-10 {
+  opacity: 1;
+}

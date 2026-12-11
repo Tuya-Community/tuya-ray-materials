@@ -1,0 +1,21 @@
+.tab-bar {
+  order: 1;
+  --icon-color: var(--tabbar-item-text-color);
+
+  :global(.smart-tabbar-item__icon) {
+    display: flex;
+  }
+
+  :global(.smart-tabbar-item--disabled) {
+    display: none;
+  }
+
+  // fix: active color not work 有时候
+  :global(.smart-tabbar-item--active) {
+    --icon-color: var(--tabbar-item-active-color);
+  }
+}
+
+.tab {
+  z-index: 2 !important;
+}

@@ -1,0 +1,12 @@
+.DS_Store
+node_modules
+.ray
+dist
+typings/tuya*
+.agents/
+.codegraph
+.clix/headless-mp-out
+.clix/headless-mp-out--*
+.clix/headless/device-snapshot.json
+.clix/headless/group-snapshot.json
+.clix/headless/serve-runtime.json

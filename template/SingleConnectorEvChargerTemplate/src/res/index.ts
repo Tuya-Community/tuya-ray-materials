@@ -1,0 +1,9 @@
+export { default as cardBg } from './card-bg.png';
+export { default as charger } from './charger.png';
+export { default as chargerLight } from './charger-light.png';
+export { default as scheduleEmpty } from './scheduleEmpty.png';
+export { default as scheduleEmptyDark } from './scheduleEmptyDark.png';
+export { default as car } from './car.png';
+export { default as floor } from './floor.png';
+export { default as version } from './version.png';
+export { default as temprature } from './temprature.svg';

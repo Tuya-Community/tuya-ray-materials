@@ -1,0 +1,63 @@
+.orderSoc {
+  display: flex;
+  flex-direction: column;
+
+  .soc {
+    order: 1;
+  }
+
+  .time {
+    order: 2;
+
+    flex-direction: column;
+    align-items: flex-end;
+    height: 136rpx;
+    justify-content: space-evenly;
+    margin-top: -136rpx;
+  }
+
+  .product {
+    order: 3;
+  }
+
+  .record {
+    order: 4;
+  }
+}
+
+.order {
+  display: flex;
+  flex-direction: column;
+
+  .record {
+    order: 1;
+    // height: 276rpx;
+  }
+
+  .product {
+    order: 2;
+  }
+
+  .time {
+    order: 3;
+  }
+}
+
+.product {
+  margin: 2.5vh 0;
+}
+
+.view {
+  min-height: 100%;
+  // overflow: hidden;
+
+  display: flex;
+  flex-direction: column;
+
+  padding-top: 2vh;
+}
+@media screen and (min-height: 668px) {
+  .view {
+    padding-top: 4vh;
+  }
+}

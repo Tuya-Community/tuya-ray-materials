@@ -1,0 +1,53 @@
+const DpCodes = {
+  // 面板用到
+  chargecard_id: 'chargecard_id',
+  update_all_card: 'update_all_card',
+  smart_charger_switch: 'smart_charger_switch',
+  auto_start_enabled: 'auto_start_enabled',
+  connect_indicate: 'connect_indicate',
+  load_current_limit: 'load_current_limit',
+  load_balance_switch: 'load_balance_switch',
+  smart_schedule: 'smart_schedule',
+  sn: 'sn',
+  charge_cur_set: 'charge_cur_set',
+  charging_power_set: 'charging_power_set',
+  output_limit_mode: 'output_limit_mode',
+  Power_Current_onoff: 'Power_Current_onoff',
+  charger_work_mode: 'charger_work_mode',
+  evse_state: 'evse_state',
+  charge_limit_switch: 'charge_limit_switch',
+  max_charge_limit: 'max_charge_limit',
+  charge_energy_once: 'charge_energy_once',
+  fault: 'fault',
+  temp_current: 'temp_current',
+  connection_state: 'connection_state',
+  charge_discharge: 'charge_discharge',
+  charge_power: 'charge_power',
+  charge_voltage: 'charge_voltage',
+  charge_current: 'charge_current',
+  voltage_current_2: 'voltage_current_2',
+  voltage_current_3: 'voltage_current_3',
+  cur_current_2: 'cur_current_2',
+  cur_current_3: 'cur_current_3',
+  B_phase_power: 'B_phase_power',
+  C_phase_power: 'C_phase_power',
+  get_soc: 'get_soc',
+  battery_percentage: 'battery_percentage',
+  charge_start_moment: 'charge_start_moment',
+  delay_set: 'delay_set',
+  system_version: 'system_version',
+  phonecall: 'phonecall',
+  panel_heartbeat: 'panel_heartbeat',
+
+  // 云端用到
+  offline_charging_records: 'offline_charging_records',
+  charge_record: 'charge_record',
+  manufacture_id: 'manufacture_id',
+
+  // 没用到的
+  online_state: 'online_state',
+  charger_events: 'charger_events',
+  switch: 'switch',
+} as const;
+
+export default DpCodes;

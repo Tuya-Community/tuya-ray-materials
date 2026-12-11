@@ -1,0 +1,53 @@
+{
+  "name": "raytpl-ev-charger-single-template",
+  "version": "0.0.1",
+  "description": "Panel SDM Template",
+  "main": "index.js",
+  "private": true,
+  "author": "Tuya.inc",
+  "license": "MIT",
+  "scripts": {
+    "start": "ray start --target tuya",
+    "build": "ray build --target tuya",
+    "lint": "eslint src --ext .ts,.tsx",
+    "lint:commit": "commitlint",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@ray-js/components": "1.7.86",
+    "@ray-js/panel-sdk": "1.13.8",
+    "@ray-js/ray": "1.7.86",
+    "@ray-js/smart-ui": "2.13.7",
+    "@ray-js/svg": "^0.2.0",
+    "@ray-js/tuya-dp-transform": "^0.0.2",
+    "@reduxjs/toolkit": "^1.9.3",
+    "@tuya-miniapp/cloud-api": "1.7.3",
+    "@tuya-miniapp/icons": "^2.1.7",
+    "ahooks": "3.5.2",
+    "clsx": "^1.2.1",
+    "dayjs": "^1.11.11",
+    "lodash": "^4.17.21",
+    "lodash-es": "^4.17.21",
+    "react": "^17.0.2",
+    "react-dom": "^17.0.2",
+    "react-redux": "^7.2.1"
+  },
+  "devDependencies": {
+    "@commitlint/cli": "19.8.1",
+    "@commitlint/config-conventional": "19.8.1",
+    "@ray-js/cli": "1.7.86",
+    "@ray-js/types": "1.7.86",
+    "@types/lodash-es": "^4.17.6",
+    "@types/react": "^17.0.24",
+    "@types/react-dom": "^17.0.9",
+    "@typescript-eslint/parser": "6.21.0",
+    "core-js": "^3.29.1",
+    "eslint": "8.57.1",
+    "typescript": "^4.4.3"
+  },
+  "resolutions": {
+    "**/@types/react": "17.0.80",
+    "launch-editor": "2.14.2",
+    "shell-quote": "1.11.0"
+  }
+}

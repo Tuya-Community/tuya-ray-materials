@@ -1,0 +1,19 @@
+export default Render({
+  setCurrencySymbol(currencyCode, locale = 'en-US') {
+    let result = '';
+
+    if (currencyCode) {
+      const formatter = new Intl.NumberFormat(locale, {
+        style: 'currency',
+        currency: `${currencyCode}`.toUpperCase(),
+        minimumFractionDigits: 0,
+        maximumFractionDigits: 0,
+      });
+      const parts = formatter.formatToParts(0);
+      const currencyPart = parts.find(part => part.type === 'currency');
+      result = currencyPart ? currencyPart.value : '';
+
+      (this.instance || this).callMethod?.('_setCurrencySymbol', currencyCode, result);
+    }
+  },
+});

@@ -1,0 +1,135 @@
+.homeContainer {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+
+  &::after {
+    content: '';
+    display: block;
+    height: constant(safe-area-inset-bottom);
+    /* 兼容 iOS < 11.2 */
+    height: env(safe-area-inset-bottom);
+    /* 兼容 iOS >= 11.2 */
+  }
+}
+
+.content {
+  flex: 1;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+
+  :global(.smart-swipe-cell__right) {
+    display: flex;
+    align-items: center;
+  }
+}
+
+@keyframes rotate {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(-360deg);
+  }
+}
+
+.tip {
+  margin-top: 15vh;
+
+  padding: 0 32rpx;
+}
+.title {
+  font-size: 36rpx;
+  font-weight: 500;
+}
+.desc {
+  font-size: 28rpx;
+  opacity: 0.7;
+
+  white-space: pre-line;
+}
+.title + .desc {
+  margin-top: 24rpx;
+}
+.search {
+  margin-top: 13vh;
+  width: 320rpx;
+  height: 320rpx;
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 72rpx;
+
+  --icon-color: var(--main-color);
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    background: conic-gradient(from 180deg at 50% 50%, var(--main-theme) 0deg, rgba(87, 151, 255, 0) 360deg);
+
+    z-index: -1;
+    animation: rotate 1.5s linear infinite;
+  }
+
+  &::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+
+    width: 244rpx;
+    height: 244rpx;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.2) 0%, rgba(255, 255, 255, 0.12) 100%), var(--main-bg);
+    z-index: -1;
+  }
+}
+
+.searchError {
+  --icon-color: #F04C4C;
+  font-size: 60rpx;
+
+  &::before {
+    background: unset;
+
+    box-sizing: border-box;
+    border: 12rpx solid #F04C4C;
+
+    z-index: -1;
+    animation: none;
+  }
+}
+.cardBox {
+  margin-top: 26vh;
+  width: 100%;
+}
+
+.footer {
+  padding: 32rpx;
+}
+
+.btns {
+  display: flex;
+
+  --button-border-width: 0;
+
+  .btnWrap {
+    flex: 1;
+  }
+  .btnWrap + .btnWrap {
+    margin-left: 24rpx;
+  }
+}

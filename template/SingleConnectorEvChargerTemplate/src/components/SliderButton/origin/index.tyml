@@ -1,0 +1,24 @@
+<sjs src="./index.sjs" module="computed"></sjs>
+
+<view class="slider-button custom-class {{ disabled ? 'slider-button-disabled' : '' }}">
+    <view class="slider-button-container">
+        <view class="slider-button-children-container" >
+            <slot />
+        </view>
+        <view class="slider-button-slider-container">
+            <view class="slider-button-slider">
+                <view class="slider-button-filter-view" />
+                <view
+                    class="slider-button-thunder-container"
+                    bindtouchstart="{{computed.touchStart}}"
+                    catch:touchmove="{{computed.touchMove}}"
+                    bindtouchend="{{computed.touchEnd}}"
+                    prop="{{restart}}"
+                    change:prop="{{computed.restart}}"
+                >
+                    <image src="{{chargeIcon}}" mode="aspectFit" style="width: 36rpx; height: 36rpx;" />
+                </view>
+            </view>
+        </view>
+    </view>
+</view>

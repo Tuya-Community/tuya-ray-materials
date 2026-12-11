@@ -1,0 +1,147 @@
+.productImageContainer {
+  position: relative;
+  // height: 688rpx;
+  width: 100%;
+
+  // 弹性收缩项:常规屏按 612rpx 展示,小屏自动缩小让出空间,
+  // 保证底部"开始充电"按钮始终在视口内
+  flex: 0 1 612rpx;
+  height: 612rpx;
+  // 收缩下限 = 612rpx - 顶部留白82rpx:只裁图内空白,主体零损伤;
+  // 更小的屏由页面滚动兜底
+  min-height: 530rpx;
+
+  overflow: hidden;
+
+  // 原-76rpx 与"结束原因"文字行重叠;-24rpx 让图形与信息区留出呼吸间距
+  margin-top: -24rpx;
+}
+
+.productImage {
+  // 满宽贴底:容器被压缩时从顶部裁切(顶部是图内留白)
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+}
+
+.floorImage {
+  position: absolute;
+  left: 50%;
+  top: 570rpx;
+  transform: translateX(-45%);
+  height: 122rpx;
+}
+.floorLight {
+  position: absolute;
+  left: 50%;
+  top: 552rpx;
+  transform: translateX(-45%);
+
+  width: 1868rpx;
+  height: 136rpx;
+
+  background: radial-gradient(29% 38% at 50% 50%, rgba(255, 255, 255, 0.42) 0%, rgba(255, 255, 255, 0) 100%);
+
+  filter: blur(32rpx);
+}
+
+.carImage {
+  position: absolute;
+  top: 114rpx;
+  right: 50%;
+  transform: translateX(726rpx);
+
+  height: 550rpx;
+}
+
+.productOnImage {
+  position: absolute;
+  top: 82rpx;
+  right: 50%;
+  transform: translateX(18rpx);
+  height: 534rpx;
+  width: 254rpx;
+}
+
+.productOffImage {
+  position: absolute;
+  top: 82rpx;
+  right: 50%;
+  transform: translateX(-98rpx);
+  height: 534rpx;
+  width: 138rpx;
+}
+
+.temperatureContainer {
+  position: absolute;
+  left: 268rpx;
+  top: 84rpx;
+  line-height: 56rpx;
+  padding: 0 24rpx;
+  background: var(--main-card-bg);
+  border-radius: 48rpx;
+  font-size: 26rpx;
+  font-weight: bold;
+
+  &::before {
+    content: "";
+    position: absolute;
+    display: block;
+
+    background: var(--main-card-bg);
+    width: 48rpx;
+    height: 2rpx;
+    min-height: 1px;
+    transform: rotate(-45deg);
+    transform-origin: right;
+    bottom: 25%;
+    left: -44rpx;
+    z-index: -1;
+  }
+}
+
+.error {
+  position: absolute;
+  top: 368rpx;
+  right: 50%;
+  transform: translateX(32rpx);
+  width: 32rpx;
+  height: 32rpx;
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 96rpx;
+    height: 96rpx;
+    border-radius: 50%;
+    background: rgba(240, 76, 76, 0.2);
+    z-index: -1;
+  }
+  &::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 64rpx;
+    height: 64rpx;
+    border-radius: 50%;
+    background: rgba(240, 76, 76, 0.2);
+    z-index: -1;
+  }
+}
+
+.warning {
+  --icon-color: #F04C4C;
+  font-size: 32rpx;
+
+  // 填感叹号
+  background-image: linear-gradient(180deg, #fff 0%, #fff 100%);
+  background-size: 60% 60%;
+  background-repeat: no-repeat;
+  background-position: center;
+}

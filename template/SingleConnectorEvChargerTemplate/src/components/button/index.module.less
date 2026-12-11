@@ -1,0 +1,24 @@
+.button {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+  background-color: var(--btn-bg, var(--main-color));
+  padding: 24rpx 0;
+  min-height: 96rpx;
+  border-radius: 52rpx;
+  font-size: 28rpx;
+  color: var(--btn-color, #fff);
+
+  &.small {
+    flex: unset;
+    min-height: 72rpx;
+    padding: 16rpx 32rpx;
+  }
+
+  &.disabled {
+    opacity: 0.3;
+    pointer-events: none;
+  }
+}
